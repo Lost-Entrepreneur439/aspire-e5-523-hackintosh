@@ -1,5 +1,6 @@
 macOS Ventura EFI for the Acer Aspire E5-523 using OpenCore. I will try to keep this EFI up to date with the latest OpenCore and kexts
 
+<img width="1366" height="768" alt="Screenshot 2026-12-17 at 12 05 27 AM" src="https://github.com/user-attachments/assets/d8b7ccd2-098a-4587-8007-c8a8046b69e8" />
 
 # WARNING! SMBIOS DETAILS ARE NOT INCLUDED IN THE CONFIG.PLIST.
 You will have to use [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) to generate an **MacBookPro14,1** SMBIOS for your system, and add them to the config.plist.
